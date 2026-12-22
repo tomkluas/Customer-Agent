@@ -146,3 +146,7 @@ Agent-Customer/
 ## License
 
 MIT
+
+## 分支说明
+
+本仓库派生自 [JC0v0/Customer-Agent](https://github.com/JC0v0/Customer-Agent)。当前分支维护者 [tomkluas](https://github.com/tomkluas) · [拾趣集个人主页与在线工具](https://www.sevru.com/)
